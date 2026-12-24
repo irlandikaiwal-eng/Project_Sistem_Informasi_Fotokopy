@@ -258,7 +258,7 @@ function customerBody() {
 async function logout(show = true) {
   if (state.token) api("/api/logout", { method: "POST", body: "{}" }).catch(() => {});
   state.token = ""; state.user = null; localStorage.removeItem("fotokopi_token"); sessionStorage.removeItem("fotokopi_token");
-  $("#appView").classList.add("hidden"); $("#loginView").classList.remove("hidden"); if (show) toast("Anda telah keluar dari sistem.");
+  $("#password").value = ""; $("#appView").classList.add("hidden"); $("#loginView").classList.remove("hidden"); if (show) toast("Anda telah keluar dari sistem.");
 }
 
 document.addEventListener("click", async event => {
