@@ -1,0 +1,21 @@
+# Data aplikasi (berisi akun, transaksi, dan file unggahan pelanggan)
+data/
+
+# Dependensi dan log
+node_modules/
+npm-debug.log*
+*.log
+
+# Dokumen laporan dan hasil render (tidak diperlukan untuk menjalankan website)
+output/
+docx_render/
+screenshots/
+build_screenshot_document.py
+*.docx
+*.pdf
+
+# Pengaturan editor dan sistem
+.vscode/
+.DS_Store
+Thumbs.db
+.env

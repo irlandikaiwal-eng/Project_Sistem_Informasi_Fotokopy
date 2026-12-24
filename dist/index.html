@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sistem informasi pengelolaan jasa fotokopi untuk pelanggan dan admin." />
+  <title>Sistem Informasi Jasa Fotokopy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main id="loginView" class="login-shell">
+    <section class="login-brand">
+      <a class="brand brand-light" href="#" aria-label="Sistem Informasi Jasa Fotokopy"><span class="brand-mark">S</span><span>Sistem Informasi Jasa Fotokopy</span></a>
+      <div class="hero-copy">
+        <span class="eyebrow light">CETAK LEBIH PRAKTIS</span>
+        <h1>Dokumen siap.<br><em>Tanpa antre.</em></h1>
+        <p>Kirim file, atur kebutuhan cetak, pantau proses, dan selesaikan pembayaran dari satu tempat.</p>
+      </div>
+      <div class="process-preview" aria-label="Alur layanan">
+        <div><span>01</span><b>Unggah file</b></div>
+        <div><span>02</span><b>Kami proses</b></div>
+        <div><span>03</span><b>Ambil pesanan</b></div>
+      </div>
+      <p class="brand-foot">© 2026 Sistem Informasi Jasa Fotokopy</p>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-card">
+        <span class="eyebrow">SELAMAT DATANG</span>
+        <h2>Masuk ke akun</h2>
+        <p class="muted">Pilih peran lalu masuk ke sistem.</p>
+        <div class="role-picker" role="tablist" aria-label="Pilih peran">
+          <button class="role-btn active" data-role="customer" role="tab">Pelanggan</button>
+          <button class="role-btn" data-role="admin" role="tab">Admin</button>
+        </div>
+        <form id="loginForm">
+          <label>Email
+            <input id="email" type="email" placeholder="nama@email.com" autocomplete="email" required />
+          </label>
+          <label>Kata sandi
+            <div class="password-wrap"><input id="password" type="password" placeholder="Kata sandi" autocomplete="current-password" required /><button id="togglePassword" type="button" aria-label="Tampilkan kata sandi">Lihat</button></div>
+          </label>
+          <div class="form-row"><label class="check"><input id="rememberMe" type="checkbox" checked /> Ingat saya</label><button type="button" class="text-btn" data-forgot>Lupa kata sandi?</button></div>
+          <button class="primary-btn wide" type="submit">Masuk ke dashboard</button>
+          <button id="registerBtn" type="button" class="text-btn" data-register>Belum punya akun? Daftar sebagai pelanggan</button>
+        </form>
+        <div class="demo-note"><b>Akun aplikasi</b><span>Masuk dengan email dan kata sandi akun Anda</span></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand brand-light" href="#"><span class="brand-mark">S</span><span>Sistem Informasi Jasa Fotokopy</span></a>
+      <nav id="sideNav" aria-label="Navigasi utama"></nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span>?</span><b>Butuh bantuan?</b><small>Hubungi operator kami</small><button data-action="help">Buka bantuan</button></div>
+        <button class="logout-btn" type="button" data-change-password><span>⚿</span> Ganti kata sandi</button>
+        <button id="logoutBtn" class="logout-btn"><span>↪</span> Keluar</button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn menu-btn" aria-label="Buka menu">☰</button>
+        <div class="search-box"><span>⌕</span><input id="globalSearch" placeholder="Cari pesanan, layanan..." /><kbd>Ctrl K</kbd></div>
+        <div class="top-actions"><button class="icon-btn" id="notifBtn" aria-label="Notifikasi">♢<i></i></button><div class="profile"><span id="avatar">RP</span><div><b id="profileName">Rani Pratama</b><small id="profileRole">Pelanggan</small></div></div></div>
+      </header>
+      <section id="pageContent" class="page-content" tabindex="-1"></section>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-card"><button class="modal-close" data-close="modal" aria-label="Tutup">×</button><div id="modalBody"></div></div>
+  </div>
+  <script src="app-real.js"></script>
+</body>
+</html>
