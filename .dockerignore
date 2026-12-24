@@ -1,0 +1,9 @@
+data
+node_modules
+output
+docx_render
+screenshots
+.git
+.vscode
+*.docx
+*.pdf

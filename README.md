@@ -72,6 +72,8 @@ Setelah login, ganti kata sandi melalui menu **Ganti kata sandi**.
 
 ## Catatan publikasi
 
-- Hosting harus menjalankan Node.js dengan perintah `npm start` (bukan hosting statis).
+- Hosting harus menjalankan Node.js (bukan hosting statis).
+- Untuk hosting berbasis Docker (misalnya Back4app Containers) sudah tersedia `Dockerfile`; aplikasi berjalan di port `3000`.
+- Isi environment variable `ADMIN_PASSWORD` dan `CUSTOMER_PASSWORD` di pengaturan hosting.
 - Pada hosting gratis yang penyimpanannya tidak permanen, pesanan dan file unggahan akan kembali ke data awal setiap kali server dimulai ulang.
 - Lakukan backup `data/db.json` dan `data/uploads/` secara berkala jika digunakan sungguhan.

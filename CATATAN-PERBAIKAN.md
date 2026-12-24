@@ -59,3 +59,7 @@ Akun awal dibuat otomatis saat `data/db.json` belum ada. Kata sandinya diambil d
 - Kata sandi akun awal tidak lagi ditulis di `server.js`; diambil dari environment variable `ADMIN_PASSWORD` dan `CUSTOMER_PASSWORD`, atau dibuat acak dan ditampilkan sekali di terminal jika tidak diisi. Database lama tidak terpengaruh.
 - File prototipe lama `dist/app.js` (tidak dipakai, tetapi berisi kata sandi akun bawaan dan dapat dibuka di alamat /app.js) dihapus.
 - File yang diubah: server.js, dist/app-real.js, dist/index.html, package.json, README.md.
+
+## Persiapan publikasi Docker (24 Desember 2026)
+
+- Ditambahkan `Dockerfile` (Node.js 20) dan `.dockerignore` agar website dapat dipublikasikan di Back4app Containers tanpa kartu kredit. Folder `data/` tidak ikut ke dalam image.
